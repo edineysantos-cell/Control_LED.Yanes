@@ -1,0 +1,36 @@
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    margin-top: 60px;
+    background-color: #f2f2f2;
+}
+
+h1 {
+    color: blueviolet;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    margin: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#ligar {
+    width: 120px;
+    
+    background-color: #43c554;
+    color: white;
+}
+
+#desligar {
+    width: 120px;
+    background-color: #d33333;
+    color: white;
+}
+
+#status {
+    margin-top: 30px;
+    font-size: 22px;
+}
